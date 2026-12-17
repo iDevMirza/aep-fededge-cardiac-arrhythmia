@@ -1,0 +1,29 @@
+{
+  "selected_federated_round": 22,
+  "rounds": 25,
+  "local_epochs_per_round": 1,
+  "clients": 5,
+  "class_names": [
+    "N",
+    "S",
+    "V",
+    "F",
+    "Q"
+  ],
+  "lead": "MLII",
+  "sample_rate": 360,
+  "samples_before": 90,
+  "samples_after": 162,
+  "wave_mean": -0.2996944189071655,
+  "wave_std": 0.5171244740486145,
+  "rr_mean": 0.8158164620399475,
+  "rr_std": 0.23912304639816284,
+  "use_rr": true,
+  "temperature": 1.9388177235488444,
+  "confidence_threshold": 0.52,
+  "validation_target_accepted_error": 0.15,
+  "max_peak_to_peak": 10.239999771118164,
+  "xai_budget_ms": 50.0,
+  "masked_update_fixed_scale": 1000000,
+  "total_estimated_payload_bytes": 71626500
+}

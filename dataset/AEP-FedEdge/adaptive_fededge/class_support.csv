@@ -1,0 +1,16 @@
+split,class,beat_count,patient_count
+Train,N,53462,26
+Train,S,1829,18
+Train,V,4135,20
+Train,F,414,10
+Train,Q,2081,3
+Validation,N,17188,9
+Validation,S,330,6
+Validation,V,1391,5
+Validation,F,382,2
+Validation,Q,1808,3
+Test,N,19652,9
+Test,S,622,7
+Test,V,1702,9
+Test,F,6,4
+Test,Q,4,1
